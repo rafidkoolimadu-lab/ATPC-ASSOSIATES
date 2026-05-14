@@ -12,25 +12,25 @@ const COLORS = [
 ];
 
 const BUSINESS_TYPES = [
-  { id: 'cafe', name: 'Cafe / Coffee Shop', icon: Coffee },
+  { id: 'b2b', name: 'B2B Wholesale', icon: Store },
   { id: 'corporate', name: 'Corporate Event', icon: Briefcase },
-  { id: 'retail', name: 'Retail Store', icon: Store },
+  { id: 'retail', name: 'Retail Chains', icon: Store },
 ];
 
 export default function Customization() {
   const [selectedColor, setSelectedColor] = useState(COLORS[0]);
-  const [businessType, setBusinessType] = useState('cafe');
+  const [businessType, setBusinessType] = useState('b2b');
   const [logoUploaded, setLogoUploaded] = useState(false);
 
   // Mock AI Suggestions
   const getSuggestions = () => {
     switch (businessType) {
-      case 'cafe':
-        return ['Warm minimalist tones', 'Minimal logo placement', 'Matte finish recommended'];
+      case 'b2b':
+        return ['Standard White/Kraft base', 'High-contrast logo placement', 'Standard eco-finish for bulk savings'];
       case 'corporate':
-        return ['Sleek monochrome', 'Prominent centered logo', 'Glossy finish for premium feel'];
+        return ['Sleek monochrome', 'Prominent centered logo', 'Premium matte finish for corporate feel'];
       case 'retail':
-        return ['Vibrant contrast colors', 'Full wrap pattern', 'Standard eco-finish'];
+        return ['Vibrant contrast colors', 'Full wrap pattern', 'Double-wall insulation recommended'];
       default:
         return ['Standard recommendations'];
     }

@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand-green: #2f5233;
-  --color-brand-green-light: #94c973;
-  --color-brand-brown: #8b5a2b;
-  --color-brand-brown-light: #d2b48c;
+  --color-brand-green: #00704A;
+  --color-brand-green-light: #1E3932;
+  --color-brand-brown: #A68A64;
+  --color-brand-brown-light: #E5D9C5;
   --color-brand-dark: #121212;
   --color-brand-light: #f8f9fa;
   --font-sans: 'Inter', system-ui, sans-serif;

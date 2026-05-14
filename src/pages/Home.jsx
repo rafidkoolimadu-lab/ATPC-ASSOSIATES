@@ -1,6 +1,8 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Leaf, ShieldCheck, Printer, Truck, ArrowRight, CheckCircle2 } from 'lucide-react';
+import heroMainImg from '../assets/products/hero_main_cup_1778731244308.png';
+import heroSecondaryImg from '../assets/products/hero_secondary_cups_1778731265525.png';
 
 const FEATURES = [
   {
@@ -10,8 +12,8 @@ const FEATURES = [
     color: 'bg-green-100 text-green-600 dark:bg-green-900/30 dark:text-green-400'
   },
   {
-    title: 'Leak-Proof Quality',
-    description: 'Advanced sealing technology ensures zero leaks even with boiling hot liquids.',
+    title: 'Manufacturing Quality',
+    description: 'ISO-certified production lines ensuring defect-free, premium grade paper cups.',
     icon: ShieldCheck,
     color: 'bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400'
   },
@@ -22,8 +24,8 @@ const FEATURES = [
     color: 'bg-purple-100 text-purple-600 dark:bg-purple-900/30 dark:text-purple-400'
   },
   {
-    title: 'Fast Delivery',
-    description: 'Express shipping options ensuring you never run out of stock.',
+    title: 'Bulk & Fast Delivery',
+    description: 'High-volume logistics and express shipping ensuring you never run out of stock.',
     icon: Truck,
     color: 'bg-orange-100 text-orange-600 dark:bg-orange-900/30 dark:text-orange-400'
   }
@@ -52,19 +54,19 @@ export default function Home() {
             >
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-green/10 text-brand-green font-medium text-sm mb-6 border border-brand-green/20">
                 <Leaf className="w-4 h-4" />
-                <span>Sustainable Packaging Solutions</span>
+                <span>Industrial Paper Cup Manufacturing</span>
               </div>
               
               <h1 className="text-5xl lg:text-7xl font-bold tracking-tight mb-6 leading-tight">
-                Premium Quality <br className="hidden lg:block"/>
+                Premium Industrial <br className="hidden lg:block"/>
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-green to-brand-brown">
-                  Paper Cups
+                  Paper Packaging
                 </span> <br/>
-                for Every Business
+                for Global Brands
               </h1>
               
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-8 max-w-lg leading-relaxed">
-                Elevate your brand with our premium, eco-friendly paper cups. Perfect for cafes, restaurants, and corporate events. Custom printed to perfection.
+                Global suppliers of premium, sustainable paper packaging. Delivering high-volume, eco-friendly paper cups directly from our state-of-the-art manufacturing facilities to your business.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4">
@@ -91,15 +93,15 @@ export default function Home() {
             >
               <div className="absolute top-0 right-0 w-[80%] h-[70%] rounded-3xl overflow-hidden shadow-2xl border-4 border-white dark:border-gray-800 z-10">
                 <img 
-                  src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
-                  alt="Premium Coffee Cup" 
+                  src={heroMainImg} 
+                  alt="Paper Cup Manufacturing" 
                   className="w-full h-full object-cover"
                 />
               </div>
               <div className="absolute bottom-10 left-0 w-[60%] h-[60%] rounded-3xl overflow-hidden shadow-2xl border-4 border-white dark:border-gray-800 z-20">
                 <img 
-                  src="https://images.unsplash.com/photo-1541167760496-1628856ab772?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-                  alt="Custom Printed Cup" 
+                  src={heroSecondaryImg} 
+                  alt="Kraft Paper Cups Stack" 
                   className="w-full h-full object-cover"
                 />
               </div>

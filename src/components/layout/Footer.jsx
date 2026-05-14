@@ -49,15 +49,15 @@ export default function Footer() {
             <ul className="space-y-4 text-sm text-gray-400">
               <li className="flex gap-3">
                 <MapPin className="w-5 h-5 text-brand-green shrink-0" />
-                <span>123 Eco Avenue, Green Park<br/>Mumbai, 400001</span>
+                <span>Koolimadu, Mavoor (Area)<br/>Kozhikode, Kerala, India</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-brand-green shrink-0" />
-                <span>+91 98765 43210</span>
+                <span>+91 9539703300, +91 8891329654</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-brand-green shrink-0" />
-                <span>hello@ecosipcups.com</span>
+                <span>atpcassociates@gmail.com</span>
               </li>
             </ul>
           </div>
@@ -86,7 +86,7 @@ export default function Footer() {
       
       {/* Floating WhatsApp Button */}
       <a 
-        href="https://wa.me/1234567890" 
+        href="https://wa.me/919539703300" 
         target="_blank" 
         rel="noreferrer"
         className="fixed bottom-6 right-6 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-110 transition-transform z-50 flex items-center justify-center"

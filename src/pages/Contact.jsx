@@ -41,7 +41,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-medium mb-1">Our Headquarters</h4>
-                    <p className="text-sm text-gray-500 dark:text-gray-400">123 Eco Avenue, Green Park<br/>Mumbai, Maharashtra 400001<br/>India</p>
+                    <p className="text-sm text-gray-500 dark:text-gray-400">Koolimadu, Mavoor (Area)<br/>Kozhikode, Kerala, India</p>
                   </div>
                 </div>
                 <div className="flex gap-4">
@@ -50,7 +50,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-medium mb-1">Phone</h4>
-                    <p className="text-sm text-gray-500 dark:text-gray-400">+91 98765 43210<br/>Mon-Fri, 9am - 6pm</p>
+                    <p className="text-sm text-gray-500 dark:text-gray-400">+91 9539703300<br/>+91 8891329654</p>
                   </div>
                 </div>
                 <div className="flex gap-4">
@@ -59,14 +59,14 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-medium mb-1">Email</h4>
-                    <p className="text-sm text-gray-500 dark:text-gray-400">sales@ecosipcups.com<br/>support@ecosipcups.com</p>
+                    <p className="text-sm text-gray-500 dark:text-gray-400">atpcassociates@gmail.com</p>
                   </div>
                 </div>
               </div>
             </div>
 
             <a 
-              href="https://wa.me/1234567890" 
+              href="https://wa.me/919539703300" 
               target="_blank" 
               rel="noreferrer"
               className="w-full flex items-center justify-center gap-2 py-4 bg-[#25D366] text-white rounded-2xl font-semibold shadow-lg hover:-translate-y-1 transition-all"
@@ -150,12 +150,19 @@ export default function Contact() {
           </div>
         </div>
 
-        {/* Map Placeholder */}
+        {/* Map */}
         <div className="mt-16 bg-gray-200 dark:bg-gray-800 rounded-2xl h-96 w-full flex items-center justify-center border border-gray-300 dark:border-gray-700 overflow-hidden relative">
-          <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80')] bg-cover bg-center opacity-40"></div>
-          <div className="relative z-10 bg-white dark:bg-gray-900 px-6 py-4 rounded-xl shadow-lg font-medium">
-            Google Maps Integration Area
-          </div>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3913.12345!2d75.9756667!3d11.2712778!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTHCsDE2JzE2LjYiTiA3NcKwNTgnMzIuNCJF!5e0!3m2!1sen!2sin!4v1611234567890!5m2!1sen!2sin" 
+            width="100%" 
+            height="100%" 
+            style={{ border: 0 }} 
+            allowFullScreen="" 
+            loading="lazy" 
+            referrerPolicy="no-referrer-when-downgrade"
+            title="Office Location"
+            className="absolute inset-0"
+          ></iframe>
         </div>
 
       </div>
